@@ -95,6 +95,11 @@ test/logic_test.dart    tests
 
 Bug reports, file name formats, HEIC support, nicer screens, testing on other phones: all very welcome. Please run `flutter test` before opening a pull request.
 
+
+## Support
+If you want to support me, you can't because Egypt sucks <3
+
+
 ## License
 
 MIT. Do what you like with it, just keep the copyright notice. See [LICENSE](LICENSE).
